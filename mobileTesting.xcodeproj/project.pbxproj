@@ -40,18 +40,18 @@
 		8B680B812EB1EE460065C04B /* Exceptions for "mobileTesting" folder in "mobileTestingTests" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
-				AC1/Cache/BookingCacheProtocol.swift,
-				AC1/Cache/UserDefaultsBookingCache.swift,
-				AC1/Error/BookingDataError.swift,
-				AC1/Manager/DataState.swift,
-				AC1/Models/Booking.swift,
-				AC1/Models/Location.swift,
-				AC1/Models/OriginDestinationPair.swift,
-				AC1/Models/Segment.swift,
-				AC1/Resource/booking.json,
-				AC1/Services/BookingServiceProtocol.swift,
-				AC1/Services/LocalJSONBookingService.swift,
 				BookingListViewController.swift,
+				Cache/BookingCacheProtocol.swift,
+				Cache/UserDefaultsBookingCache.swift,
+				Error/BookingDataError.swift,
+				Manager/DataState.swift,
+				Models/Booking.swift,
+				Models/Location.swift,
+				Models/OriginDestinationPair.swift,
+				Models/Segment.swift,
+				Resource/booking.json,
+				Services/BookingServiceProtocol.swift,
+				Services/LocalJSONBookingService.swift,
 			);
 			target = 8B680B5F2EB1ED990065C04B /* mobileTestingTests */;
 		};

@@ -27,7 +27,6 @@ class BookingDataManager {
     }
     
     // MARK: - 公开接口
-    ///  AC 1
     func loadBooking(with useCache: Bool = true) {
         guard useCache else {
             refreshBooking()
@@ -54,7 +53,6 @@ class BookingDataManager {
         }
     }
     
-    /// 清除缓存
     func clearCache() throws {
         try cache.clearCache()
         booking = nil
@@ -62,7 +60,6 @@ class BookingDataManager {
         dataState = nil
     }
     
-    /// 网络请求获取数据
     private func refreshBooking() {
         
         service.fetchBooking()
@@ -81,7 +78,6 @@ class BookingDataManager {
         
     }
     
-    ///  缓存获取数据
     private func getCurrentBooking() -> DataState {
         if let booking = booking {
             let state = booking.isExpired ? DataState.expired(booking) : .cached(booking)
